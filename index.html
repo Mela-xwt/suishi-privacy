@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>拾事 SuiShi · 隐私政策</title>
+<meta name="description" content="拾事 SuiShi 隐私政策：端侧处理，不联网、不上传、不共享。">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --paper: #F7F3EC;
+    --card: #FFFDFA;
+    --sage: #C9D7CC;
+    --sage-soft: #E7EEE8;
+    --sage-deep: #5B7263;
+    --ink: #343A36;
+    --ink-2: #6F6A5E;
+    --line: #E5DCC9;
+    --line-soft: #E8E1D7;
+  }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: 'HarmonyOS Sans SC', 'MiSans', 'PingFang SC', 'Microsoft YaHei UI', 'Microsoft YaHei', sans-serif;
+    background: var(--paper);
+    background-image: radial-gradient(#EBE3D3 1.1px, transparent 1.1px);
+    background-size: 34px 34px;
+    color: var(--ink);
+    line-height: 1.85;
+    min-height: 100vh;
+  }
+  .page { max-width: 720px; margin: 0 auto; padding: 48px 20px 72px; }
+
+  /* 顶部品牌区 */
+  .brandbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 40px; }
+  .brand { display: flex; align-items: baseline; gap: 12px; }
+  .brand .cn { font-size: 26px; font-weight: 700; letter-spacing: 0.10em; color: var(--ink); }
+  .brand .en { font-size: 15px; letter-spacing: 0.22em; color: #8A7A63; font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+  .stamp {
+    width: 52px; height: 52px; flex: none;
+    background: var(--card); border: 2px solid var(--line);
+    border-radius: 10px; transform: rotate(4deg);
+    box-shadow: 0 6px 18px rgba(52, 58, 54, 0.08);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .stamp span { font-size: 24px; font-weight: 700; color: var(--sage-deep); }
+
+  /* 标题卡 */
+  .hero {
+    background: var(--card);
+    border: 2px solid var(--line);
+    border-radius: 24px;
+    box-shadow: 0 24px 60px rgba(52, 58, 54, 0.10), 0 6px 18px rgba(52, 58, 54, 0.05);
+    padding: 40px 32px 32px;
+    position: relative;
+    margin-bottom: 44px;
+    text-align: center;
+  }
+  .hero .tape {
+    position: absolute; top: -16px; left: 50%; transform: translateX(-50%) rotate(-2deg);
+    width: 120px; height: 32px;
+    background: rgba(201, 215, 204, 0.8);
+    border-left: 2px dashed rgba(91, 114, 99, 0.3);
+    border-right: 2px dashed rgba(91, 114, 99, 0.3);
+    box-shadow: 0 3px 8px rgba(52, 58, 54, 0.08);
+  }
+  .hero h1 { font-size: 26px; letter-spacing: 0.06em; margin-bottom: 10px; }
+  .hero .meta { font-size: 13.5px; color: var(--ink-2); }
+  .hero .badge {
+    display: inline-block; margin-top: 18px;
+    font-size: 12.5px; letter-spacing: 0.08em;
+    color: var(--sage-deep); background: var(--sage-soft);
+    border: 1px solid rgba(91, 114, 99, 0.25);
+    border-radius: 999px; padding: 5px 16px;
+  }
+
+  /* 章节目录 */
+  .toc {
+    background: var(--sage-soft);
+    border: 1.5px dashed rgba(91, 114, 99, 0.35);
+    border-radius: 18px;
+    padding: 18px 22px;
+    margin-bottom: 40px;
+  }
+  .toc .toc-title { font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: var(--sage-deep); margin-bottom: 10px; }
+  .toc ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .toc a { font-size: 13.5px; color: var(--ink-2); text-decoration: none; border-bottom: 1px solid transparent; }
+  .toc a:hover, .toc a:focus-visible { color: var(--sage-deep); border-bottom-color: rgba(91, 114, 99, 0.45); }
+
+  /* 政策章节卡 */
+  section.card {
+    background: var(--card);
+    border: 1.5px solid var(--line-soft);
+    border-radius: 20px;
+    box-shadow: 0 10px 28px rgba(52, 58, 54, 0.05);
+    padding: 22px 26px 20px;
+    margin-bottom: 16px;
+    scroll-margin-top: 24px;
+  }
+  section.card h2 {
+    display: flex; align-items: center; gap: 10px;
+    font-size: 16.5px; letter-spacing: 0.03em;
+    color: var(--ink);
+    margin-bottom: 10px;
+  }
+  section.card h2::before {
+    content: ""; width: 8px; height: 8px; flex: none;
+    background: var(--sage); border-radius: 2px;
+    transform: rotate(45deg);
+    box-shadow: inset 0 0 0 1.5px rgba(91, 114, 99, 0.4);
+  }
+  section.card p { font-size: 14.5px; color: var(--ink-2); margin: 5px 0; }
+
+  footer {
+    margin-top: 44px; text-align: center;
+    font-size: 12.5px; color: var(--ink-2);
+  }
+  footer .dash { width: 120px; margin: 0 auto 18px; border-top: 2px dashed rgba(91, 114, 99, 0.4); }
+  footer .brandline { color: var(--sage-deep); font-weight: 600; letter-spacing: 0.05em; }
+
+  /* 手机适配 */
+  @media (max-width: 480px) {
+    .page { padding: 32px 14px 56px; }
+    .brandbar { margin-bottom: 30px; }
+    .brand .cn { font-size: 22px; }
+    .brand .en { font-size: 13px; }
+    .hero { padding: 32px 20px 26px; border-radius: 20px; }
+    .hero h1 { font-size: 21px; }
+    section.card { padding: 18px 18px 16px; border-radius: 16px; }
+    section.card h2 { font-size: 15.5px; }
+    section.card p { font-size: 14px; }
+    .toc { padding: 14px 16px; }
+  }
+
+  /* 打印友好 */
+  @media print {
+    body { background: #fff; background-image: none; }
+    .page { max-width: none; padding: 0; }
+    .hero, section.card { box-shadow: none; }
+    .toc { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="brandbar">
+    <div class="brand">
+      <span class="cn">拾事</span>
+      <span class="en">SuiShi</span>
+    </div>
+    <div class="stamp" aria-hidden="true"><span>拾</span></div>
+  </div>
+
+  <header class="hero">
+    <div class="tape" aria-hidden="true"></div>
+    <h1>拾事隐私政策</h1>
+    <p class="meta">生效日期：2026 年 12 月 9 日 · 适用版本 v1.0.0</p>
+    <span class="badge">端侧处理 · 不联网 · 不上传 · 不共享</span>
+  </header>
+
+  <nav class="toc" aria-label="政策目录">
+    <p class="toc-title">政策目录</p>
+    <ul>
+      <li><a href="#s1">一、我们如何看待你的信息</a></li>
+      <li><a href="#s2">二、应用会接触到哪些信息</a></li>
+      <li><a href="#s3">三、信息如何处理</a></li>
+      <li><a href="#s4">四、权限使用</a></li>
+      <li><a href="#s5">五、信息存储与安全</a></li>
+      <li><a href="#s6">六、HarmonyOS 系统服务说明</a></li>
+      <li><a href="#s7">七、信息的删除与导出</a></li>
+      <li><a href="#s8">八、未成年人</a></li>
+      <li><a href="#s9">九、政策变更</a></li>
+      <li><a href="#s10">十、联系我们</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="card" id="s1">
+      <h2>一、我们如何看待你的信息</h2>
+      <p>拾事是一款运行在你设备上的端侧个人信息收集与事项管理应用。核心原则只有一条：您的信息只在本机处理和保存，应用自身不联网、不上传、不共享。</p>
+      <p>本政策说明应用会接触到哪些信息、这些信息如何被处理，以及你可以如何管理它们。</p>
+    </section>
+
+    <section class="card" id="s2">
+      <h2>二、应用会接触到哪些信息</h2>
+      <p>只有你主动提供的内容：</p>
+      <p>1. 在快速收件、手动创建时输入的文字；</p>
+      <p>2. 通过系统分享发送给拾事的文本和图片；</p>
+      <p>3. 从系统图库选择导入的截图；</p>
+      <p>4. 以上内容在本机解析后生成的事项、日期、提醒等结构化信息。</p>
+      <p>应用不会在后台采集信息，不会读取通讯录、位置、剪贴板等与你操作无关的数据。</p>
+    </section>
+
+    <section class="card" id="s3">
+      <h2>三、信息如何处理</h2>
+      <p>全部在本机完成：文字与截图的识别解析由本机端侧引擎执行；解析结果与你的记录保存在应用沙箱内的本地数据库中。</p>
+      <p>应用不连接任何服务器，不上传任何内容，解析与提醒计算均不依赖网络。</p>
+    </section>
+
+    <section class="card" id="s4">
+      <h2>四、权限使用</h2>
+      <p>通知（提醒）：用于在事项到期时向你发送本地提醒，需要你在系统弹窗中授权。拒绝授权后应用仍可正常记录内容，只是无法弹出提醒。</p>
+      <p>系统选择器：备份导出、恢复备份与截图导入均通过系统文件 / 图库选择器完成，你只在选择时授权所选文件，应用不常驻持有图库等权限。</p>
+      <p>应用未申请网络、定位、通讯录、麦克风、相机等权限。</p>
+    </section>
+
+    <section class="card" id="s5">
+      <h2>五、信息存储与安全</h2>
+      <p>你的数据保存在应用沙箱的本地数据库中，系统为每个应用隔离存储空间，其他应用无法访问。</p>
+      <p>备份导出的 .suibak 文件可设置密码，使用 AES-256-GCM 加密；未设密码的备份文件请自行妥善保管，避免被他人获取。</p>
+    </section>
+
+    <section class="card" id="s6">
+      <h2>六、HarmonyOS 系统服务说明</h2>
+      <p>以下能力由 HarmonyOS 系统在本机提供，与云端无关：</p>
+      <p>1. 系统代理提醒：按计划在通知中心展示到期提醒（可配合系统通知设置管理）；</p>
+      <p>2. 系统分享：其他应用把内容发送给拾事的标准通道；</p>
+      <p>3. 系统备份扩展：跟随系统备份机制保存应用数据，可在系统设置中管理；</p>
+      <p>4. 系统文件 / 图库选择器：仅在你主动操作时出现。</p>
+    </section>
+
+    <section class="card" id="s7">
+      <h2>七、信息的删除与导出</h2>
+      <p>你可以在应用内删除任何信件与事项；</p>
+      <p>可以通过「备份导出」把全部数据打包为一个文件自行保存；</p>
+      <p>可以通过「恢复备份」用备份内容整体替换当前数据；</p>
+      <p>卸载应用将删除保存在本机的全部数据，且无法恢复，请提前自行备份。</p>
+    </section>
+
+    <section class="card" id="s8">
+      <h2>八、未成年人</h2>
+      <p>本应用为个人效率工具，不面向未满 14 周岁的儿童设计。</p>
+    </section>
+
+    <section class="card" id="s9">
+      <h2>九、政策变更</h2>
+      <p>本政策的更新会随应用新版本一同发布，你可以在本页随时查看最新内容。</p>
+    </section>
+
+    <section class="card" id="s10">
+      <h2>十、联系我们</h2>
+      <!-- TODO(开发者填写)：建议在此补充公开联系邮箱，例如 suishi@example.com；
+           补充后请同步更新应用内 PrivacyPolicySheet 第十章与应用市场资料，保持三处一致。 -->
+      <p>你可以通过应用市场的应用详情页反馈渠道与开发者取得联系。</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="dash" aria-hidden="true"></div>
+    <p class="brandline">拾事 SuiShi · 开发者：谢婉婷</p>
+    <p>本页面内容与应用内置隐私政策一致</p>
+  </footer>
+
+</div>
+</body>
+</html>
